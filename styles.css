@@ -1,0 +1,27 @@
+.btn-success{
+    height:50px;
+    width:100px;
+}
+.cards{
+    display:flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+    gap:20px; 
+}
+.cards-two{
+    display:flex;
+    align-items: center;
+    margin-top: 50px;
+    justify-content: center;
+    gap:20px; 
+}
+.form{
+   display:flex;
+    align-items: center;
+    margin-top: 50px;
+    justify-content: center;
+} 
+*{
+    background-color: antiquewhite;
+}
